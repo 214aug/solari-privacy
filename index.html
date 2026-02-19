@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solari — Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --warm: #97704D;
+            --warm-light: #d4a574;
+            --bg: #FDFBF8;
+            --text: #2a2a2a;
+            --text-light: #6b6b6b;
+            --border: #e8e0d6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 28px;
+            color: var(--warm);
+            letter-spacing: 0.02em;
+        }
+
+        .header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 36px;
+            font-weight: 400;
+            color: var(--text);
+            margin-top: 20px;
+        }
+
+        .updated {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--warm);
+            margin-top: 40px;
+            margin-bottom: 12px;
+        }
+
+        h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text);
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text);
+            margin-bottom: 14px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 14px;
+        }
+
+        ul li {
+            font-size: 15px;
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 6px;
+        }
+
+        ul li::before {
+            content: '·';
+            position: absolute;
+            left: 4px;
+            color: var(--warm);
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        a {
+            color: var(--warm);
+            text-decoration: none;
+            border-bottom: 1px solid var(--warm-light);
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-color: var(--warm);
+        }
+
+        .contact {
+            margin-top: 40px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .contact p {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .contact a {
+            font-weight: 500;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 20px 60px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Solari</div>
+            <h1>Privacy Policy</h1>
+            <p class="updated">Last updated: February 17, 2026</p>
+        </div>
+
+        <p>Solari ("the App") is developed by Ryan Abraham. This policy describes how your information is collected, used, and shared.</p>
+
+        <h2>Information We Collect</h2>
+
+        <h3>Location Data</h3>
+        <p>The App uses your device location or a manually entered city to calculate sun event times for your area. Location coordinates are sent to Apple WeatherKit and the sunrise-sunset.org API solely to retrieve sun data. Your location is not stored on any external server or shared with third parties.</p>
+
+        <h3>Usage Data</h3>
+        <p>The App uses Firebase Analytics to collect anonymous usage data such as app opens, feature usage, and crash reports. This data is not linked to your identity and is used solely to improve the App. You can learn more about Firebase's data practices at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+        <h3>User Data</h3>
+        <p>Your streaks, journal entries, goals, and preferences are stored locally on your device and synced via Firebase for backup and cross-device access. This data is associated with your account and is not shared with third parties.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>The App uses the following third-party services:</p>
+        <ul>
+            <li>Apple WeatherKit — for sun event and weather data</li>
+            <li>Firebase Authentication — for account management</li>
+            <li>Firebase Firestore — for data sync and backup</li>
+            <li>Firebase Analytics — for anonymous usage analytics</li>
+            <li>sunrise-sunset.org API — as a fallback for sun event data</li>
+            <li>Open-Meteo API — for UV index data</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>We do not sell, rent, or share your personal data with third parties for advertising or marketing purposes. The App contains no advertising.</p>
+
+        <h2>Data Storage and Security</h2>
+        <p>Local data is stored on your device. Synced data is stored in Firebase, which uses industry-standard encryption and security practices.</p>
+
+        <h2>Your Choices</h2>
+        <p>You can delete your local data at any time by uninstalling the App. You may disable location access in your device settings and manually enter a city instead.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>The App does not knowingly collect information from children under 13.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy from time to time. Changes will be reflected by the "Last updated" date above.</p>
+
+        <div class="contact">
+            <p>Questions about this policy?</p>
+            <p><a href="mailto:thesolariapp@gmail.com">thesolariapp@gmail.com</a></p>
+        </div>
+    </div>
+</body>
+</html>
